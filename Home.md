@@ -1,1 +1,1 @@
-Welcome to the Neruina wiki!
+See [What is This?](/What-Is-This%3F)
