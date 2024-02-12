@@ -36,5 +36,7 @@ Neruina wraps the main tick methods for blocks, entities and items, then catches
 
 Neruina tries its best to prevent the loss of items or progress, understandably this isn't always possible but it's better than you being locked out of your world.
 
+If too many ticking exceptions happen in a short time Neruina will deliberately crash the game, see [Too Many Ticking Exceptions](https://github.com/Bawnorton/Neruina/wiki/Too-Many-Ticking-Exceptions) for more information.
+
 ## What do I do next?
 Neruina has prevented your game from crashing, but it is just a bandaid, you should address the cause by viewing your `latest.log` and looking for what exception was thrown and reporting it to the respective mod author, or modpack author. If you don't know what you're looking for, you can head over to the [Fabric](https://discord.com/invite/v6v4pMv) or [NeoForge](https://discord.gg/UvedJ9m) discord servers and people there will be able to help identify which mod you should report the error to.
