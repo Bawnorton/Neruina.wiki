@@ -26,7 +26,7 @@ Forge provides two options in their `forge-server.toml` config called `removeErr
 
 ## How does Neruina handle Ticking Exceptions?
 Neruina wraps the main tick methods for blocks, entities and items, then catches any exceptions that are thrown and handles them depending on what threw the exception:
-- If it was an Entity, Neruina immediately kills it as if it were `/kill`'d, thus, drops are not lost.
+- If it was an Entity, Neruina suspends it and allows the user to choose whether the entity should be killed or try to allow it to resume ticking. The config option `auto_kill_ticking_entities` can be set to `true` to kill immediately instead of suspending.
 - If it was a Block Entity, Neruina will remove the ticking part of the block but not the block itself, the block inventory (if it has one) and state will remain but it will no longer update. For example, if Neruina does this to a hopper, the hopper will not be able to transfer items until it is reloaded or broken/replaced.
 - If it was a Block that ticked from a random tick (like farmland or copper), that block will not be allowed to tick in that position unless moved or reloaded.
 - If it was an Item, Neruina will prevent that item from ticking in its current slot, if it is moved, the item will try to tick again and Neruina will catch it.
