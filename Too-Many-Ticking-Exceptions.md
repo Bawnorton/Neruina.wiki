@@ -2,7 +2,7 @@
 
 Since 2.0.0 Neruina has a threshold of Ticking Exceptions that can occur in a short period, once reached a crash report is generated and Neruina forces the game to close.
 
-The default threshold is 10 and the oldest entry is removed every 200 ticks (10 seconds). The threshold can be changed in the config by changing the value of `ticking_exception_threshold`. If it's set to -1, the threshold will be ignored and Neruina will not deliberately crash the game.
+The default threshold is 20 and the oldest entry is removed every 200 ticks (10 seconds). The threshold can be changed in the config by changing the value of `ticking_exception_threshold`. If it's set to -1, the threshold will be ignored and Neruina will not deliberately crash the game.
 
 ### What to do next?
 
