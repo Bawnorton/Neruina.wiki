@@ -26,9 +26,9 @@ Forge provides two options in their `forge-server.toml` config called `removeErr
 
 ### How does Neruina handle Ticking Exceptions?
 Neruina wraps the main tick methods for blocks, entities and items, then catches any exceptions that are thrown and handles them depending on what threw the exception:
-- If it was an Entity, Neruina suspends it and allows the user to choose whether the entity should be killed or try to allow it to resume ticking. The config option `auto_kill_ticking_entities` can be set to `true` to kill immediately instead of suspending.
-- If it was a Block Entity, Neruina will remove the ticking part of the block but not the block itself, the block inventory (if it has one) and state will remain but it will no longer update. For example, if Neruina does this to a hopper, the hopper will not be able to transfer items until it is reloaded or broken/replaced.
-- If it was a Block that ticked from a random tick (like farmland or copper), that block will not be allowed to tick in that position unless moved or reloaded.
+- If it was an Entity, Neruina suspends it and allows operator users to choose whether the entity should be killed or try to allow it to resume ticking. The config option `auto_kill_ticking_entities` can be set to `true` to kill immediately instead of suspending.
+- If it was a Block Entity, Neruina will remove the ticking part of the block but not the block itself, the block inventory (if it has one) and the state will remain but no longer update. For example, if Neruina does this to a hopper, the hopper will not be able to transfer items. An operator can try to resume the ticking of the block entity, or it can be picked up and placed down again to resume ticking.
+- If it was a Block that ticked from a random tick (like farmland or copper), that block will not be allowed to tick in that position until an operator tries to resume it or it's picked up and placed down again.
 - If it was an Item, Neruina will prevent that item from ticking in its current slot, if it is moved, the item will try to tick again and Neruina will catch it.
 - If it was a Player, one of two things happen:
     - If the Player is on a server the player will be kicked to ensure the server does not crash.
