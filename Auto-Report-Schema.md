@@ -7,6 +7,8 @@ Example:
 {
   "modid": "neruina",
   "repo": "Bawnorton/NeruinaAutoReports",
+  "body": "<report>",
+  "title": "<modid> - <date>",
   "labels": ["auto-report"]
 }
 ```
