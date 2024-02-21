@@ -11,6 +11,7 @@ Example:
 }
 ```
 
+## Fields
 | Field | Type | Description |
 | --- | --- | --- |
 | `modid` | mandatory | The modid of the mod you want to be associated with `repo` |
