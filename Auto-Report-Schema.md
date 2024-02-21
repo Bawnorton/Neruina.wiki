@@ -1,6 +1,15 @@
-## Auto Report Schema
+## Config File
 
 Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `data` folder.
+
+Example:
+```json
+{
+  "modid": "neruina",
+  "repo": "Bawnorton/NeruinaAutoReports",
+  "labels": ["auto-report"]
+}
+```
 
 | Field | Type | Description |
 | --- | --- | --- |
