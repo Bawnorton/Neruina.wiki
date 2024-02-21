@@ -30,7 +30,7 @@ Accepts:
 | Parameter | Replacement |
 | --- | --- |
 | `<date>` | The date in `Month Day, Year` form |
-| `<modid>` | The modid of the suspected culrpit |
+| `<modid>` | The modid |
 | `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, ItemStack` or `Unknown` |
 | `<name>` | The name of the errored object |
 
