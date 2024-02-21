@@ -20,7 +20,8 @@ Default:
 Accepts:
 | Parameter | Replacement |
 | --- | --- |
-| `<date>` | The date in `Month Day, Year` form |
+| `<date>` | The current date in `Month Day, Year` format |
+| `<time>` | The current time in `hour:minute am/pm` format |
 | `<modid>` | The modid |
 | `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, `ItemStack` or `Unknown` |
 | `<name>` | The name of the errored object |
