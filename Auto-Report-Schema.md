@@ -1,3 +1,5 @@
+## Auto Report Schema
+
 Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `data` folder.
 
 | Field | Type | Description |
@@ -8,3 +10,32 @@ Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `
 | `body` | optional | Body of the issue report. See [Body Title]() |
 | `labels` | optional | List of labels to assign to the issue. <br>Default: `["bug", "auto-report"]` |
 | `assignees` | optional | List of usernames for who to assign to the issue. <br>Default: `[]` |
+
+### Issue Title
+Default:
+```
+[Neruina]: Ticking Exception Auto Report (<type>: <name>)
+```
+Accepts:
+| Parameter | Replacement |
+| --- | --- |
+| `<date>` | The date in `Month Day, Year` form |
+| `<modid>` | The modid of the suspected culrpit |
+| `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, ItemStack` or `Unknown` |
+| `<name>` | The name of the errored object |
+
+### Issue Body
+Default:
+```
+### Automatic Report Created by **NeruinaAutoReporter**
+Neruina detected a ticking exception in "<modid>" (<type>: <name>)
+            
+Generated Report:
+<report>
+```
+Accepts:
+
+All of `Issue Title` and 
+| Parameter | Replacement |
+| --- | --- |
+| `<report>` | The generated report |
