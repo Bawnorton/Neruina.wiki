@@ -7,4 +7,4 @@ Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `
 | `title` | optional | Title of the created issues. See [Issue Title]() |
 | `body` | optional | Body of the issue report. See [Body Title]() |
 | `labels` | optional | List of labels to assign to the issue. <br>Default: `["bug", "auto-report"]` |
-| `assignees` | optional | List of usernames for who to assign to the issue. <br>Default: [] |
+| `assignees` | optional | List of usernames for who to assign to the issue. <br>Default: `[]` |
