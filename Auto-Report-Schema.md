@@ -2,17 +2,6 @@
 
 Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `data` folder.
 
-Example:
-```json
-{
-  "modid": "neruina",
-  "repo": "Bawnorton/NeruinaAutoReports",
-  "body": "<report>",
-  "title": "<modid> - <date>",
-  "labels": ["auto-report"]
-}
-```
-
 ## Fields
 | Field | Type | Description |
 | --- | --- | --- |
@@ -51,3 +40,15 @@ All of `Issue Title` and
 | Parameter | Replacement |
 | --- | --- |
 | `<report>` | The generated report |
+
+
+#### Example:
+```json
+{
+  "modid": "neruina",
+  "repo": "Bawnorton/NeruinaAutoReports",
+  "body": "<report>",
+  "title": "<modid> - <date>",
+  "labels": ["auto-report"]
+}
+```
