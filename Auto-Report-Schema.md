@@ -1,6 +1,6 @@
 ## Config File
 
-Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `data` folder.
+Opt-in to auto-reporting by creating a `<modid>/neruina/auto_report.json` file in your `data` folder.
 
 ## Fields
 | Field | Type | Description |
@@ -20,8 +20,8 @@ Default:
 Accepts:
 | Parameter | Replacement |
 | --- | --- |
-| `<date>` | The current date in `Month Day, Year` format |
-| `<time>` | The current time in `hour:minute am/pm` format |
+| `<date>` | The current date in `Month. Day, Year` format |
+| `<time>` | The current time in `hour:minute:second a.m./p.m.` format |
 | `<modid>` | The modid |
 | `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, `ItemStack` or `Unknown` |
 | `<name>` | The name of the errored object |
