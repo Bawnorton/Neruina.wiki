@@ -42,7 +42,7 @@ All of `Issue Title` and
 | `<report>` | The generated report |
 
 
-#### Example:
+## Example:
 ```json
 {
   "modid": "neruina",
