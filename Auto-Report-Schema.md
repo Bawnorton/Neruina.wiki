@@ -1,6 +1,6 @@
 ## Config File
 
-Opt-in to auto-reporting by creating a `neruina/auto_report.json` file in your `data` folder.
+Opt-in to auto-reporting by creating a `neruina/settings/auto_report.json` file in your `data` folder.
 
 ## Fields
 | Field | Type | Description |
