@@ -18,16 +18,22 @@ Default:
 [Neruina]: Ticking Exception Auto Report (<type>: <name>)
 ```
 Accepts:
-| Parameter | Replacement |
-| --- | --- |
-| `<date>` | The current date in `Month. Day, Year` format |
-| `<time>` | The current time in `hour:minute:second a.m./p.m.` format |
-| `<modid>` | The modid |
-| `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, `ItemStack` or `Unknown` |
-| `<name>` | The name of the errored object |
-| `<modloader>` | The mod loader being used |
-| `<modversion>` | The version of the mod specified with the `modid` entry |
-| `<mcversion>` | The Minecraft version |
+| Parameter | Replacement | Modifiable |
+| --- | --- | --- |
+| `<date>` | The current date in `Month. Day, Year` format | `false` |
+| `<time>` | The current time in `hour:minute:second a.m./p.m.` format | `false` |
+| `<modid>` | The modid | `true` |
+| `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, `ItemStack` or `Unknown` | `true` |
+| `<name>` | The name of the errored object | `true` |
+| `<modloader>` | The mod loader being used | `true` |
+| `<modversion>` | The version of the mod specified with the `modid` entry | `false` |
+| `<mcversion>` | The Minecraft version | `false` |
+
+The modifiable parameters can be modified in the following ways:
+```
+<Parameter> -> Captilised replacement
+<PARAMETER> -> SCREAMING CASE REPLACEMENT
+```
 
 ### Issue Body
 Default:
@@ -41,10 +47,9 @@ Generated Report:
 Accepts:
 
 All of `Issue Title` and 
-| Parameter | Replacement |
-| --- | --- |
-| `<report>` | The generated report |
-
+| Parameter | Replacement | Modifiable |
+| --- | --- | --- |
+| `<report>` | The generated report | `false` |
 
 ## Example:
 ```json
