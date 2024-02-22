@@ -25,6 +25,9 @@ Accepts:
 | `<modid>` | The modid |
 | `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, `ItemStack` or `Unknown` |
 | `<name>` | The name of the errored object |
+| `<modloader>` | The mod loader being used |
+| `<modversion>` | The version of the mod specified with the `modid` entry |
+| `<mcversion>` | The Minecraft version |
 
 ### Issue Body
 Default:
