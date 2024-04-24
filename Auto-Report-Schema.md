@@ -9,8 +9,8 @@ Opt-in to auto-reporting by creating a `<modid>/neruina/auto_report.json` file i
 | `repo` | mandatory | Defined by `Owner/Name` (**NOT A URL**) and is the repo where you want the automatic reports to go |
 | `title` | optional | Title of the created issues. See [Issue Title](#issue-title) |
 | `body` | optional | Body of the issue report. See [Body Title](#issue-body) |
-| `labels` | optional | List of labels to assign to the issue. <br>Default: `["bug", "auto-report"]` |
-| `assignees` | optional | List of usernames for who to assign to the issue. <br>Default: `[]` |
+
+Unfortunately labels and assignees cannot be added as github's api requires the issue creator to have write permissions to the repository. I recommend using https://github.com/marketplace/actions/regex-issue-labeler to automatically label the generated issues.
 
 ### Issue Title
 Default:
@@ -57,7 +57,6 @@ All of `Issue Title` and
   "modid": "neruina",
   "repo": "Bawnorton/NeruinaAutoReports",
   "body": "<report>",
-  "title": "<modid> - <date>",
-  "labels": ["auto-report"]
+  "title": "<modid> - <date>"
 }
 ```
