@@ -5,7 +5,7 @@ Opt-in to auto-reporting by creating a `<modid>/neruina/auto_report.json` file i
 ## Fields
 | Field | Type | Description |
 | --- | --- | --- |
-| `modid` | mandatory | The modid of the mod you want to be associated with `repo` |
+| `modid` | mandatory | The modid to listen for. If a mod with this modid is identified as a potential source, the repository specified by `repo` will receive the issue. Set to `*` to listen to all, useful for modpacks |
 | `repo` | mandatory | Defined by `Owner/Name` (**NOT A URL**) and is the repo where you want the automatic reports to go |
 | `title` | optional | Title of the created issues. See [Issue Title](#issue-title) |
 | `body` | optional | Body of the issue report. See [Body Title](#issue-body) |
@@ -14,15 +14,16 @@ Unfortunately labels and assignees cannot be added as github's api requires the 
 
 ### Issue Title
 Default:
-```
-[Neruina]: Ticking Exception Auto Report (<type>: <name>)
+```md
+[Neruina]: Ticking Exception Auto Report (<date> - <time>)
 ```
 Accepts:
 | Parameter | Replacement | Modifiable |
 | --- | --- | --- |
 | `<date>` | The current date in `Month. Day, Year` format | `false` |
 | `<time>` | The current time in `hour:minute:second a.m./p.m.` format | `false` |
-| `<modid>` | The modid | `true` |
+| `<modid>` | The modid specified in the config | `true` |
+| `<sources>` | A comma separated list of modids that were identified as potential sources | `false` |
 | `<type>` | The cause of the ticking exception. One of `Entity`, `BlockEntity`, `BlockState`, `ItemStack` or `Unknown` | `true` |
 | `<name>` | The name of the errored object | `true` |
 | `<modloader>` | The mod loader being used | `true` |
@@ -37,26 +38,38 @@ The modifiable parameters can be modified in the following ways:
 
 ### Issue Body
 Default:
-```
-### Automatic Report Created by **NeruinaAutoReporter**
+```md
+## Automatic Report Created by **NeruinaAutoReporter**
 Neruina detected a ticking exception in "<modid>" (<type>: <name>)
-            
-Generated Report:
+
+### Environment:
+- Minecraft Version: <mcversion>
+- Mod Loader: <modloader>
+- Mod Version: <modversion>
+    
+## Report:
+<details>
+<summary>Generated Crash Report</summary>
+
 <report>
+
+</details>
+
+This issue was created automatically by Neruina's AutoReporter. To opt-out of this feature, remove the neruina/auto_report.json file from your mod's data resources.
 ```
 Accepts:
 
 All of `Issue Title` and 
 | Parameter | Replacement | Modifiable |
 | --- | --- | --- |
-| `<report>` | The generated report | `false` |
+| `<report>` | The generated report in a code-block | `false` |
 
 ## Example:
 ```json
 {
   "modid": "neruina",
   "repo": "Bawnorton/NeruinaAutoReports",
-  "body": "<report>",
-  "title": "<modid> - <date>"
+  "body": "## Report:\n<report>",
+  "title": "Auto Report [<sources>] (<date> - <time>)"
 }
 ```
