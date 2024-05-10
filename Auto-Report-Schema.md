@@ -68,7 +68,7 @@ All of `Issue Title` and
 | --- | --- | --- |
 | `<report>` | The generated report in a code-block | `false` |
 
-Max Length: 65536 Chars, if exceeded `<report>` will be replaced by a gist.
+Max Length: 65536 Chars, if exceeded `<report>` will be replaced by a gist, if still exceeded the issue will fail to generate.
 
 ## Example:
 ```json
