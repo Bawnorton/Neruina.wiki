@@ -32,6 +32,8 @@ Accepts:
 | `<modversion>` | The version of the mod specified with the `modid` entry | `false` |
 | `<mcversion>` | The Minecraft version | `false` |
 
+Max Length: 256 Chars, rest will be cutoff with "..."
+
 The modifiable parameters can be modified in the following ways:
 ```
 <Parameter> -> Captilised replacement
@@ -65,6 +67,8 @@ All of `Issue Title` and
 | Parameter | Replacement | Modifiable |
 | --- | --- | --- |
 | `<report>` | The generated report in a code-block | `false` |
+
+Max Length: 65536 Chars, if exceeded `<report>` will be replaced by a gist.
 
 ## Example:
 ```json
