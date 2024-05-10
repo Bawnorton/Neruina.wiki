@@ -12,7 +12,7 @@ Opt-in to auto-reporting by creating a `<modid>/neruina/auto_report.json` file i
 | `title` | optional | Title of the created issues. See [Issue Title](#issue-title) |
 | `body` | optional | Body of the issue report. See [Body Title](#issue-body) |
 
-Unfortunately labels and assignees cannot be added as github's api requires the issue creator to have write permissions to the repository. I recommend using https://github.com/marketplace/actions/regex-issue-labeler to automatically label the generated issues.
+Unfortunately labels and assignees cannot be added as github's api requires the issue creator to have [write permissions to the repository](https://docs.github.com/en/rest/issues/labels?apiVersion=2022-11-28#add-labels-to-an-issue:~:text=following%20permission%20sets%3A-,issues%3Awrite,pull_requests%3Awrite,-Parameters%20for%20%22Add). I recommend using https://github.com/marketplace/actions/regex-issue-labeler to automatically label the generated issues.
 
 ### Issue Title
 Default:
