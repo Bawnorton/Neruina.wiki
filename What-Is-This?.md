@@ -22,7 +22,7 @@ The traditional method for resolving ticking exceptions is to prevent the tickin
 
 Unfortunately, a side effect of this is deleting more than what is causing the problem, thus, typically progress is lost.
 
-Forge provides two options in their `forge-server.toml` config called `removeErroringEntities` (ticking entities) and `removeErroringTileEntities` (ticking block entities) which serve the same purpose as Neruina and are sufficient in most cases, but it is a bit more destructive. Neruina was originally a Fabric-only mod, but due to popular demand and minimal increase in development time, it was ported to Forge.
+Neo/Forge provides two options in their `forge-server.toml` config called `removeErroringEntities` (ticking entities) and `removeErroringTileEntities` (ticking block entities) which serve the same purpose as Neruina, but are more destructive (will remove erroring things rather than suspend them). Neruina was originally a Fabric-only mod, but due to popular demand and minimal increase in development time, it was ported to Forge and then to NeoForge.
 
 ### How does Neruina handle Ticking Exceptions?
 Neruina wraps the main tick methods for blocks, entities and items, then catches any exceptions that are thrown and handles them depending on what threw the exception:
