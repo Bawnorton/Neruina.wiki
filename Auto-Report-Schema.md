@@ -2,7 +2,7 @@
 
 ## Config File
 
-Opt-in to auto-reporting by creating a `<modid>/neruina/auto_report.json` file in your `data` folder.
+Opt-in to auto-reporting by creating a `<modid>/neruina/auto_report.json` file in your `data` folder or in a datapack.
 
 ## Fields
 | Field | Type | Description |
