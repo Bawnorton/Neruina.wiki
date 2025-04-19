@@ -5,4 +5,5 @@
 
 ### Developer Pages:
 [Auto Report Schema](/Bawnorton/Neruina/wiki/Auto-Report-Schema)
+
 [Blacklist Schema](/Bawnorton/Neruina/wiki/Blacklist-Schema)
