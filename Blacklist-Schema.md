@@ -10,6 +10,7 @@ Opt-out of Neruina's handling by creating a `<modid>/neruina/blacklist.json` fil
 | Field | Type | Description |
 | --- | --- | --- |
 | `namespaces` | optional | Namespaces to ignore |
+| `entities` | optional | Entity ids to ignore |
 | `blocks` | optional | Block ids to ignore (for random ticks) |
 | `block_entities` | optional | Block entity type ids to ignore (for regular ticks) |
 | `items` | optional | Item ids to ignore |
