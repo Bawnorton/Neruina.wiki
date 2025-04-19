@@ -1,6 +1,6 @@
 # Blacklist System
 
-Some mods may want their items or blocks to hard crash instead of being suspended ensuring their users send them the crash reports.
+Some mods or modpacks may want items or blocks to hard crash instead of being suspended ensuring their users send them the crash reports.
 
 ## Config File
 
