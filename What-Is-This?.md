@@ -4,6 +4,17 @@ Neruina is a mod which prevents most ticking exceptions from occurring and stops
 ### TL;DR
 Something broke, Neruina prevent that thing from crashing and bricking your game. The cause should be addressed by opening your log and sharing the crash with the mod author, or if you're using a modpack, share it with the modpack creator.
 
+### Where did the actions go? (2.x -> 3.x)
+<details>
+<summary>Expand</summary>
+
+TL;DR
+You need to be OP to receive them, run `/neruina show_suspended` to view them again.
+
+If you used Neruina 2.x the actions were sent to all players regardless of whether they could perform the actions or not, leading to unrecognized command errors, in 3.x only those who have permission to run the actions will see the actions, so raise your permission level to the minimum specified in the config, default 2, and you'll receive them. Run `/neruina show_suspended` to get previously suspended entries re-sent in chat as a list, clicking on the each entry will produce the actions for that entry.
+
+</details>
+
 ### What is a "Ticking Exception"?
 
 First, let's start with what it means for something to "tick". 
